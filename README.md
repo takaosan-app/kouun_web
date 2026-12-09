@@ -23,4 +23,4 @@
 
 ## 公開
 
-`git push` では公開されません。`npx wrangler deploy` で Cloudflare に出します。
+`main` に push すると、Cloudflare（Workers Builds）が自動で公開します（1分ほどかかります）。反映されないときは、ダッシュボードの Deployments でビルドの結果を見ます。
