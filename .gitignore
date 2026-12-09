@@ -1,5 +1,7 @@
 .DS_Store
 .gitignore
 .env
+.venv
 .wrangler
+.claude/
 __pycache__/
