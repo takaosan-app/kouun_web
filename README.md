@@ -10,6 +10,7 @@
 | `tools/` | `kouun_docs` の原稿（Markdown）からページを作るスクリプト |
 | `wrangler.jsonc` | Cloudflare Workers の設定（`public/` を静的サイトとして出す） |
 | `AGENTS.md` | このリポジトリで作業するAI向けの決まりごと |
+| `CLAUDE.md` | Claude Codeに、`AGENTS.md`と全フォルダに共通の決まりごと（`kouun_docs`の`master/AGENTS.md`）を読み込ませる |
 
 ## ページの作り方
 
